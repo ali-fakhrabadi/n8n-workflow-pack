@@ -19,7 +19,9 @@ and checks every result.
 > `example` domains). It is not client work. All outside services are mocked in the tests: no
 > real social, email, sheet or CRM accounts are used.
 
-![01 Social post with human approval, in the n8n editor](assets/screenshots/01-social-approval-canvas.png)
+![Workflow 01 in the n8n editor, a run that retried and published, a run that failed and raised an alert, and what the mock services received](assets/demo/09-n8n-workflow-pack-demo.gif)
+
+*Recorded from a stack kept after a harness run (50/50 events passed), shown at 1.4x speed.*
 
 ## Quick start
 
@@ -86,6 +88,8 @@ webhook (token) → Settings → Validate ──invalid──▶ 400 + reason
   ids only, never the payload.
 
 Details per workflow and node: [docs/workflows.md](docs/workflows.md).
+
+![01 Social post with human approval, in the n8n editor](assets/screenshots/01-social-approval-canvas.png)
 
 | Email to spreadsheet | Lead follow-up |
 |---|---|
