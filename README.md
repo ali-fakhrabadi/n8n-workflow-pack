@@ -21,6 +21,23 @@ and checks every result.
 
 ![01 Social post with human approval, in the n8n editor](assets/screenshots/01-social-approval-canvas.png)
 
+## Quick start
+
+Needs Docker with Compose v2. One command starts a fresh n8n with the four workflows
+imported and published, replays the recorded events against the mocks and keeps the editor
+open on [127.0.0.1:5678](http://127.0.0.1:5678):
+
+```bash
+git clone https://github.com/ali-fakhrabadi/n8n-workflow-pack.git && cd n8n-workflow-pack
+HARNESS_KEEP=1 HARNESS_EDITOR=1 tests/harness/run.sh
+```
+
+Sign in as `owner@example.com` with the password in the run's `n8n_owner_password` secret;
+the script prints where the secrets are and how to remove the stack.
+
+To build your own pack on top of it, use **Use this template** at the top of this page. To
+put the workflows into an n8n you already run, see [Use the workflows](#use-the-workflows).
+
 ## Results
 
 Measured by [`tests/harness/run.sh`](tests/harness/run.sh) on n8n 2.45.6: four full runs on
